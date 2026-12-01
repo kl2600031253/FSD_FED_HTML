@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+
+    <h2>Testing action,method and target</h2>
+    <form action="https://httpbin.org/get" method="get" target="_blank">
+        <label for="search-box">Search Course:</label>
+        <input type="text" id="search-box" name="course-query" placeholder="e.g React">
+        <button type="submit">Send via GET</button>
+    </form>
+
+<h2>Testing POST and enctype</h2>
+    <form action="https://httpbin.org/post" method="post" enctype="multipart/form-data">
+      <fieldset>
+        <legend>Secure Upload</legend>
+
+        <label for="user-pass">Password:</label>
+        <input type="password" id="user-pass" name="secret_pass" required>
+
+        <label for="notes-pic">Upload Notes:</label>
+        <input type="file" id="notes-pic" name="notes_file" accept="image/*,.pdf">
+
+        <button type="submit">Send via POST</button>
+      </fieldset>
+    </form>
+
+    <h2>Step 4: Testing Native Validation</h2>
+
+<form action="https://httpbin.org/post" method="post">
+  <fieldset>
+    <legend>Student Verification</legend>
+
+    <label for="stu-email">College Email:</label>
+    <input type="email" id="stu-email" name="email" required>
+
+    <label for="stu-id">6-Digit Roll Code:</label>
+    <input type="text" id="stu-id" name="roll" pattern="[0-9]{6}" title="Enter exactly 6 digits" required>
+
+    <label for="stu-sem">Semester (1-12):</label>
+    <input type="number" id="stu-sem" name="semester" min="1" max="12" required>
+
+    <button type="submit">Verify & Submit</button>
+  </fieldset>
+
+</form>
+</body>
+</html>

@@ -1,0 +1,75 @@
+/**/
+
+body{
+    margin: 0;
+    padding: 0px;
+    font-family: Arial, sans-serif;
+    font-size: 14px;
+}
+header{
+    background-color:aqua;
+    text-align: center;
+    padding:0px ;
+}
+header h1{
+    margin: 0;
+    font-size: 25px;
+}
+nav{
+    background-color:darksalmon;
+    text-align: center;
+    padding: 5px;
+}
+nav a{
+    margin: 0 10px;
+    background-color:grey;
+    text-decoration:underline ;
+    font-size: 12px;
+}
+a:hover{
+    color: aqua;
+}
+main{
+    padding:15px;
+}
+/*Latest News*/
+section{
+    background-color: lightyellow;
+    padding: 15px;
+    margin-bottom:5px;
+    text-align: center;
+}
+/*Latest News Article*/
+article{
+     background-color: lightyellow;
+    padding: 15px;
+    margin-bottom:5px;
+    text-align: center;   
+}
+/*Upcoming Events*/
+aside{
+    background-color:wheat;
+    padding:15px;
+    margin-bottom: 5px;
+    text-align: center;
+}
+/*Headings*/
+h2{
+    font-size: 18px;
+    margin-top: 0;
+}
+/*Paragraph*/
+p{
+    font-size: 10px;
+}
+/*Footer*/
+footer{
+    background-color: blanchedalmond;
+    text-align: center;
+    padding: 10px;
+}
+footer p{
+    background-color: beige;
+    color:black ;
+    font-size: 10px;
+}
