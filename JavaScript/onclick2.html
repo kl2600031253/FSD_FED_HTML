@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Adding numbers</title>
+</head>
+<body>
+    <h2>two numbrrs</h2>
+    <input type="number" id="num1" placeholder="Enter a number">
+    <input type="number" id="num2" placeholder="Enter number">
+    <br></br>
+    <button onclick="addnumber()">Click for Add</button>
+    <button onclick="multiplyNumber()">Click for Multiply</button>
+    <button onclick="divideNumber()">Click for Divide</button>
+    <h3 id="result1"></h3>
+    <h3 id="result2"></h3>
+    <h3 id="result3"></h3>
+    <script>
+        function addnumber()
+        {
+        let a=Number(document.getElementById("num1").value);
+        let b=Number(document.getElementById("num2").value);
+        let sum=a+b;
+        document.getElementById("result1").innerHTML="Addition = "+sum;
+        }
+        function multiplyNumber()
+        {
+            let a=Number(document.getElementById("num1").value);
+            let b=Number(document.getElementById("num2").value);
+            let multiply=a*b;
+            document.getElementById("result2").innerHTML="Multiplication Result: "+multiply;
+        }
+        function divideNumber()
+        {
+            let a=Number(document.getElementById("num1").value);
+            let b=Number(document.getElementById("num2").value);
+            let divide=a/b;
+            document.getElementById("result3").innerHTML="Division Result: "+divide;
+        }
+    </script>
+</body>
+</html>
